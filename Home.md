@@ -1,6 +1,6 @@
 Welcome to the SCSDemo wiki!  You will find guides to specialized views within the Repository based on ecosystem participation: 
 
-* [Acquirers] 
+* [Acquirers] (https://github.com/sholomc/SCSDemo/tree/master/SCSProject)
 * [Integrators]
 * Modelers
 * Testers and Verifiers
