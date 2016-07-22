@@ -2,6 +2,6 @@ Welcome to the SCSDemo wiki!  You will find guides to specialized views within t
 
 * [Acquirers] (https://github.com/sholomc/SCSDemo/tree/master/SCSProject)
 * [Integrators](https://github.com/sholomc/SCSDemo/tree/master/SCSProject/Models)
-* Modelers
+* [Modelers] (https://github.com/sholomc/SCSDemo/tree/modeling)
 * Testers and Verifiers
 
